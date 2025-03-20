@@ -6,7 +6,7 @@
 | Žanr                     | Visual novel            |
 | Tema                     | HFY/Deathworlders       |
 | Datum početka projekta   | 04.03.2025              |
-| Datum završetka projekta | 24.05.2025 (12. tjedan) |
+| Datum završetka projekta | 23.05.2025 (12. tjedan) |
 
 ---
 
@@ -16,7 +16,9 @@ Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
 
 Specifični ciljevi:
 - Razviti funkcionalnu i stabilnu verziju igre.
-- Implementirati sve ključne mehanike igre.
+- Osmisliti prikladnu priču za odabranu tematiku sa više mogućih završetaka.
+- Izraditi likove za priču i njihove kognitivne agente.
+- Dodati zvučne efekte i pozadinsku glazbu.
 - Osigurati kvalitetan dizajn i korisničko iskustvo.
 - Pripremiti i objaviti igru na platformi itch.io.
 - Dokumentirati razvoj u GitHub repozitoriju.
