@@ -1,6 +1,6 @@
 # 1. Opće informacije
 
-| Naziv time               | G4P8                    |
+| Naziv tima               | G4P8                    |
 | ------------------------ | ----------------------- |
 | Platforma                | Twine                   |
 | Žanr                     | Visual novel            |
