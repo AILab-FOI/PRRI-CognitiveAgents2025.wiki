@@ -44,11 +44,11 @@ Specifični ciljevi:
 
 # 5. Izlazi projekta
 
-Igra: Potpuno funkcionalna verzija igre spremna za igranje.
-GitHub repozitorij: Poveznica na kôd igre dostupan s verzioniranjem.
-Stranica za objavu igre: Poveznica na Itch.io.
-Prezentacija: Završno izlaganje o procesu razvoja i rezultatu projekta.
-GDD: Poveznica na dokument
+- Igra: Potpuno funkcionalna verzija igre spremna za igranje.
+- GitHub repozitorij: Poveznica na kôd igre dostupan s verzioniranjem.
+- Stranica za objavu igre: Poveznica na Itch.io.
+- Prezentacija: Završno izlaganje o procesu razvoja i rezultatu projekta.
+- GDD: Poveznica na dokument
 
 # 6. Odgovornosti članova tima
 
