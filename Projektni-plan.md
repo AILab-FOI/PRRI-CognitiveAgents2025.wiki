@@ -1,15 +1,14 @@
 # 1. Opće informacije
 
-| Naziv tima               | G4P8                    |
-| ------------------------ | ----------------------- |
-| Platforma                | Twine                   |
-| Žanr                     | Visual novel            |
-| Tema                     | HFY/Deathworlders       |
-| Datum početka projekta   | 04.03.2025              |
-| Datum završetka projekta | 23.05.2025 (12. tjedan) |
+| Naziv tima               | G4P8              |
+| ------------------------ | ----------------- |
+| Platforma                | Twine             |
+| Žanr                     | Visual novel      |
+| Tema                     | HFY/Deathworlders |
+| Datum početka projekta   | 04.03.2025        |
+| Datum završetka projekta | 24.05.2025        |
 
 ---
-
 # 2. Ciljevi projekta
 
 Glavni cilj: Razviti igru prema zadanim specifikacijama u roku od 10 tjedana.
@@ -28,8 +27,9 @@ Specifični ciljevi:
 
 # 3. Gantogram
 
----
+![[Online Gantt 20250321 (2).png]]
 
+---
 # 4. Projektne aktivnosti
 
 | Tjedan (od<br>početka nastave) | Aktivnosti                           | Opis                                                                                                                                                                                     |
@@ -47,34 +47,36 @@ Specifični ciljevi:
 # 5. Izlazi projekta
 
 - Igra: Potpuno funkcionalna verzija igre spremna za igranje.
-- GitHub repozitorij: Poveznica na kôd igre dostupan s verzioniranjem.
-- Stranica za objavu igre: Poveznica na Itch.io.
+- GitHub repozitorij: https://github.com/AILab-FOI/PRRI-CognitiveAgents2025
+- Stranica za objavu igre: https://ailab-foi.itch.io/prri-cognitiveagents2025
 - Prezentacija: Završno izlaganje o procesu razvoja i rezultatu projekta.
-- GDD: Poveznica na dokument
-
+- GDD: https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/wiki/Game-Design-Document
+- 
+---
 # 6. Odgovornosti članova tima
 
-| Ime i prezime     | Uloga              | Odgovornosti                                                                                                        |
-| ----------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| Ivan Cimerman     | Voditelj projekta  | Koordinacija tima, praćenje napretka, organizacija sastanaka, komunikacija s mentorima, upravljanje dokumentacijom. |
-| Leonardo Mihalina | Programer          | Razvoj igre u Twineu, integracija JavaScript i Python skripti, implementacija mehanika igre.                        |
-| Nika Laštro       | UX/UI dizajner     | Dizajn korisničkog sučelja, izrada vizualnih elemenata (HTML, CSS), optimizacija korisničkog iskustva.              |
-| Boris Šarić       | Umjetnik           | Ilustracija likova, pozadina i vizualnih efekata, prilagodba umjetničkog stila za konzistentnost.                   |
-| Sara Krišto       | Narativni dizajner | Pisanje priče, razvoj likova i dijaloga, struktura grana priče, prilagodba narativa za interaktivnost.              |
-| Tomislav Ćosić    | Kompozitor         | Skladanje originalne glazbe, izrada zvučnih efekata, balansiranje audio elemenata igre.                             |
-| Ivan Šango        | Tester             | Igranje i testiranje igre, prijava bugova, kontrola kvalitete, davanje povratnih informacija timu.                  |
+| Ime i prezime                                                 | Uloga              | Odgovornosti                                                                                                        |
+| ------------------------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------------------------------- |
+| **Ivan Cimerman**                                             | Voditelj projekta  | Koordinacija tima, praćenje napretka, organizacija sastanaka, komunikacija s mentorima, upravljanje dokumentacijom. |
+| **Leonardo Mihalina**, Sara Krišto, Ivan Šango, Ivan Cimerman | Programer          | Razvoj igre u Twineu, integracija JavaScript i Python skripti, implementacija mehanika igre.                        |
+| **Nika Laštro**, Ivan Cimerman, Boris Šarić                   | UX/UI dizajner     | Dizajn korisničkog sučelja, izrada vizualnih elemenata (HTML, CSS), optimizacija korisničkog iskustva.              |
+| **Boris Šarić**, Tomislav Ćosić                               | Umjetnik           | Ilustracija likova, pozadina i vizualnih efekata, prilagodba umjetničkog stila za konzistentnost.                   |
+| **Sara Krišto**, Nika Laštro                                  | Narativni dizajner | Pisanje priče, razvoj likova i dijaloga, struktura grana priče, prilagodba narativa za interaktivnost.              |
+| **Tomislav Ćosić**, Nika Laštro                               | Glazba i zvuk      | Pronalaženje glazbe za igru, izrada zvučnih efekata, balansiranje audio elemenata igre.                             |
+| **Ivan Šango**, Sara Krišto                                   | Tester             | Igranje i testiranje igre, prijava bugova, kontrola kvalitete, davanje povratnih informacija timu.                  |
 
 ---
 
 # 7. Rizici i mjere ublažavanja
 
-| Rizik                                 | Vjerojatnost | Utjecaj | Mjere ublažavanja                                                               |
-| ------------------------------------- | ------------ | ------- | ------------------------------------------------------------------------------- |
-| Kašnjenje u razvoju                   | Srednja      | Visok   | Redoviti sastanci, praćenje gantograma                                          |
-| Tehnički problemi                     | Niska        | Srednji | Detaljnije proučavanje materijala, upit profesora                               |
-| Vanjski uvjeti(ostali predmeti)       | Visoka       | Visok   | Bolja organizacija i planiranje unaprijed                                       |
-| Premalo sadržaja                      | Srednja      | Srednji | Timski rad i suradnja                                                           |
-| Nedostatak motivacije                 | Srednja      | Visok   | Postavljanje kratkoročnih ciljeva, slavljenje malih pobjeda.                    |
-| Scope creep (prevelik opseg projekta) | Visoka       | Visok   | Jasno definiranje osnovnih značajki, prioritizacija zadataka.                   |
-| Neiskustvo u razvoju igara            | Srednja      | Srednji | Korištenje provjerenih alata i resursa, konzultacija s iskusnijim developerima. |
-| Loše upravljanje verzijama koda       | Srednja      | Visok   | Redovita upotreba GitHub repozitorija, jasno definirane grane i commit poruke.  |
+| Rizik                                 | Vjerojatnost | Utjecaj | Mjere ublažavanja                                                                  |
+| ------------------------------------- | ------------ | ------- | ---------------------------------------------------------------------------------- |
+| Kašnjenje u razvoju                   | Srednja      | Visok   | Redoviti sastanci, praćenje gantograma                                             |
+| Tehnički problemi                     | Niska        | Srednji | Detaljnije proučavanje materijala, upit profesora                                  |
+| Vanjski uvjeti(ostali predmeti)       | Visoka       | Visok   | Bolja organizacija i planiranje unaprijed                                          |
+| Premalo sadržaja                      | Srednja      | Srednji | Timski rad i suradnja                                                              |
+| Nedostatak motivacije                 | Srednja      | Visok   | Postavljanje kratkoročnih ciljeva, slavljenje malih pobjeda, preraspodjela poslova |
+| Scope creep (prevelik opseg projekta) | Visoka       | Visok   | Jasno definiranje osnovnih značajki, prioritizacija zadataka                       |
+| Neiskustvo u razvoju igara            | Srednja      | Srednji | Korištenje provjerenih alata i resursa, konzultacija s iskusnijim developerima     |
+| Loše upravljanje verzijama koda       | Srednja      | Visok   | Redovita upotreba GitHub repozitorija, jasno definirane grane i commit poruke      |
+
