@@ -27,8 +27,6 @@ Specifični ciljevi:
 
 # 3. Gantogram
 
-![[Online Gantt 20250321 (2).png]]
-
 ---
 # 4. Projektne aktivnosti
 
