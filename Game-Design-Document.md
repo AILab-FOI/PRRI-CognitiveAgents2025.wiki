@@ -24,8 +24,8 @@ Automatski generiran i ažuriran.
 
 ## 5. Priča i okružje
 
-- Narativ: Kratki pregled priče igre.
-- Postavke svijeta: Opis svijeta igre.
+- Narativ: Godina je 2367. U visoko-tehnološkom megagradu Nova Europa, čovječanstvo prvi put susreće vanzemaljsku vrstu – napredne, ali krhke Cortije. Dok svijet raspravlja mogu li im se vjerovati, pojavljuje se nova prijetnja – ratnički Vraxili koji najavljuju uništenje Zemlje. Igrač mora odlučiti: hoće li čovječanstvo preživjeti samo, uz pomoć Cortija – ili neće preživjeti uopće?
+- Postavke svijeta: Svijet igre smješten je u 2367. godinu, na Zemlju koja je tehnološki napredna, ali društveno podijeljena. Nacionalne granice su nestale, zamijenjene Globalnom Federacijom kojom upravlja tehnokratska elita. Radnja igre se odvija u megagradu Nova Europa – futuristički grad s letećim vozilima i vrlo naprednom tehnologijom u centru pažnje te periferijom koja tone u siromaštvo i industrijski kaos.
 - Likovi: Glavni likovi i njihove uloge u igri.
 
 ## 6. Vizuali
