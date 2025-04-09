@@ -4,13 +4,13 @@
 - Datum: 24.05.2025
 - Inačica: 1.0
 - Članovi tima: 
-* * Ivan Šango, 
-* * Nika Laštro, 
-* * Sara Krišto, 
-* * Ivan Cimerman, 
-* * Boris Šarić, 
-* * Tomislav Ćosić, 
-* * Leonardo Mihalina
+* Ivan Šango, 
+* Nika Laštro, 
+* Sara Krišto, 
+* Ivan Cimerman, 
+* Boris Šarić, 
+* Tomislav Ćosić, 
+* Leonardo Mihalina
 
 ## 2. Sadržaj
 Ovaj dokument pruža sveobuhvatan pregled igre Edge of Extinction. Sadržaj uključuje ključne informacije o konceptu igre, mehanikama igranja, narativu, vizualima, zvuku, tehničkim detaljima, planu razvoja, kao i sve relevantne dodatne informacije. Dokument je podijeljen u više sekcija, kako bi korisnici i razvojni tim imali jasnu predstavu o svakom aspektu igre.
