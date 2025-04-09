@@ -38,7 +38,7 @@ Automatski generiran i ažuriran.
 
 - **Zvučni efekti**: zvuk nakon pritiska gumba, zvuk tipkanja prilikom ispisivanja teksta, glas koji pripovijeda za vrijeme uvodne scene
 
-- *Glazba*: Izrađena primarno na klaviru uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
+- **Glazba**: Izrađena primarno na klaviru uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
 * Glavna Tema - svira na početnom ekranu, dramatičnog je stila uz postepeno pojačavanje i smanjivanje glasnoće, atmosfera koja simulira dubinu svemira, ali i napetost
 * Tema Nove Europe - svira za vrijeme 1.scene u Novoj Europi, ozbiljnijeg tona, ali tiša i mirnija, jednostavna melodija koja stvara atmosferu, ali ne prevladava nad razgovorom likova
 
