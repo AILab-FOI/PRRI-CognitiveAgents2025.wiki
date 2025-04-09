@@ -4,13 +4,13 @@
 - Datum: 24.05.2025
 - Inačica: 1.0
 - Članovi tima: 
-* Ivan Šango, 
-* Nika Laštro, 
-* Sara Krišto, 
-* Ivan Cimerman, 
-* Boris Šarić, 
-* Tomislav Ćosić, 
-* Leonardo Mihalina
+   * Ivan Šango, 
+   * Nika Laštro, 
+   * Sara Krišto, 
+   * Ivan Cimerman, 
+   * Boris Šarić, 
+   * Tomislav Ćosić, 
+   * Leonardo Mihalina
 
 ## 2. Sadržaj
 Ovaj dokument pruža sveobuhvatan pregled igre Edge of Extinction. Sadržaj uključuje ključne informacije o konceptu igre, mehanikama igranja, narativu, vizualima, zvuku, tehničkim detaljima, planu razvoja, kao i sve relevantne dodatne informacije. Dokument je podijeljen u više sekcija, kako bi korisnici i razvojni tim imali jasnu predstavu o svakom aspektu igre.
@@ -29,6 +29,8 @@ Ovaj dokument pruža sveobuhvatan pregled igre Edge of Extinction. Sadržaj uklj
 - Sučelje i korisničko iskustvo (UI/UX): Pregled sučelja i shema upravljanja.
 ![image](https://github.com/user-attachments/assets/5eb831be-af4c-4e76-961a-1a7b7f3b5bcc)
 Ova slika prikazuje početni zaslon igre koji je izrađen kao skica u alatu Figma. Služi kao vizualni prijedlog prije implementacije stvarnog izbornika u Twine. Dizajn daje opći dojam atmosfere igre i način na koji će korisnik započinjati igru kroz glavnu početnu scenu.
+
+
 ![image](https://github.com/user-attachments/assets/d502640e-6be0-43fa-921c-8cca428d6352)
 Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti nakon što korisnik klikne na gumb "New Game" na početnom zaslonu. Zaslon predstavlja uvod u priču, kroz koji će korisnik biti uveden u svijet igre. Također, predviđeno je da narator vodi radnju, dok će glazba dodatno doprinijeti stvaranju odgovarajuće atmosfere i dočarati scenu. 
 ## 5. Priča i okružje
