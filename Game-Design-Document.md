@@ -1,19 +1,18 @@
 ## 1. Naslovna stranica
 
-- Naslov igre
-- Datum
-- Inačica
-- Članovi tima
+- Naslov igre: Edge of Extinction
+- Datum: 24.05.2025
+- Inačica: 1.0
+- Članovi tima: Ivan Šango, Nika Laštro, Sara Krišto, Ivan Cimerman, Boris Šarić, Tomislav Ćosić, Leonardo Mihalina
 
 ## 2. Sadržaj
-
-Automatski generiran i ažuriran.
+Ovaj dokument pruža sveobuhvatan pregled igre Edge of Extinction. Sadržaj uključuje ključne informacije o konceptu igre, mehanikama igranja, narativu, vizualima, zvuku, tehničkim detaljima, planu razvoja, kao i sve relevantne dodatne informacije. Dokument je podijeljen u više sekcija, kako bi korisnici i razvojni tim imali jasnu predstavu o svakom aspektu igre.
 
 ## 3. Sažetak
 
-- Koncept igre: Visokorazinski pregled igre.
-- Jedinstvenost: Što vašu igru čini istaknutom?
-- Ciljna publika: Za koga je ova igra?
+* ** Koncept igre:** Edge of Extinction je vizualna novela koja uključuje interakciju s kognitivnim agentima (AI). Radnja se odvija u 2367. godini, gdje se čovječanstvo nalazi pod prijetnjom vanzemaljske invazije. Igrači preuzimaju ulogu protagonista koji donose ključne odluke kroz dijaloge s raznim likovima, uključujući vanzemaljce, uz simulaciju društvenih interakcija i moralnih dilema. Igra nudi dinamičan sustav odluka, gdje svaki odabir utječe na buduće događaje i odnos s različitim frakcijama, uključujući sumnjive vanzemaljske posjetitelje - Cortije.
+*  **Jedinstvenost**: Što čini Edge of Extinction posebnim je njezin spoj vizualne novele i naprednih AI agenata koji reagiraju na odluke igrača u stvarnom vremenu. Igra nudi bogatu narativnu strukturu s više mogućih ishodnih linija koje ovise o moralnim odlukama i izborima koje igrač donosi tijekom interakcija s likovima. Svaka odluka može imati dugoročne posljedice, a interakcije s vanzemaljskim predstavnicima, poput Nylar-a, igraju ključnu ulogu u razvoju radnje.
+*  **Ciljna publika:** Edge of Extinction namijenjena je igračima koji uživaju u dubokim narativima s odlučujućim moralnim dilemama. Igra je pogodna za ljubitelje vizualnih novela gdje odluke igrača imaju izravan utjecaj na razvoj radnje. Osim toga, ljubitelji znanstvene fantastike i igara koje istražuju teme kao što su vanzemaljske civilizacije, interakcije među vrstama i političke odluke, također će uživati u ovoj igri. 
 
 ## 4. Igranje
 
@@ -21,7 +20,10 @@ Automatski generiran i ažuriran.
 - Progresija igre: Kako se napreduje kroz igru (nivoi, priča, itd.).
 - Izazovi i nagrade: Vrste izazova i nagrada za igrača.
 - Sučelje i korisničko iskustvo (UI/UX): Pregled sučelja i shema upravljanja.
-
+![image](https://github.com/user-attachments/assets/5eb831be-af4c-4e76-961a-1a7b7f3b5bcc)
+Ova slika prikazuje početni zaslon igre koji je izrađen kao skica u alatu Figma. Služi kao vizualni prijedlog prije implementacije stvarnog izbornika u Twine. Dizajn daje opći dojam atmosfere igre i način na koji će korisnik započinjati igru kroz glavnu početnu scenu.
+![image](https://github.com/user-attachments/assets/d502640e-6be0-43fa-921c-8cca428d6352)
+Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti nakon što korisnik klikne na gumb "New Game" na početnom zaslonu. Zaslon predstavlja uvod u priču, kroz koji će korisnik biti uveden u svijet igre. Također, predviđeno je da narator vodi radnju, dok će glazba dodatno doprinijeti stvaranju odgovarajuće atmosfere i dočarati scenu. 
 ## 5. Priča i okružje
 
 - **Narativ**: Godina je 2367. U visoko-tehnološkom megagradu Nova Europa, čovječanstvo prvi put susreće vanzemaljsku vrstu – napredne, ali krhke Cortije. Dok svijet raspravlja mogu li im se vjerovati, pojavljuje se nova prijetnja – ratnički Vraxili koji najavljuju uništenje Zemlje. Igrač mora odlučiti: hoće li čovječanstvo preživjeti samo, uz pomoć Cortija – ili neće preživjeti uopće?
