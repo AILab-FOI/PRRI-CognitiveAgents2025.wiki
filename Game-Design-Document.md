@@ -41,9 +41,9 @@ Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti
 
 ## 6. Vizuali
 
-- Vizualni stil: Opis vizualnog stila igre i umjetnička inspiracija.
-- Dizajn likova: Konceptualna umjetnost i opisi glavnih likova.
-Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između vanzemaljske vrste i čovječanstva. Dizajn lika Corti upućuje na njegovu dobrotu, intelektualnost kao i želju za pomoći ljudskoj vrsti u njenom napretku, s obzirom na Vraxile- dizajn samog lika je također i blag što upućuje na njegovu krhkost. Drugi glavni lik u ovoj igri jeste predstavnik predatora pod nazivom Vraxili. Dizajn ovog lika je agresivan i borben te sam li odiše neprijateljskom atmosferom koji je spreman nanijeti štetu ljudskoj vrsti. 
+- Vizualni stil: Umjetnička inspiracija i vizualni stil koji je primjenjen na vizualima igre potječe od SF žanrova animiranih filmova kao i sličnih igri koje koriste ovaj stil. Za vizualni stil likova kao i samog okruženja korištena je tehnika vektorske grafike izražena pomoću 2D stila pri čemu je kod likova dodana blaga dubina kako bi sami igrač bolje mogao doživiti priču. Ova tehnika je korištena iz više razloga ali glavni je zbog animacije samih likova gdje alat za animaciju jasno može prepoznati potrebne dijelove za animaciju(kao što su usta, glava, nos, oći i sl.)
+- Dizajn likova: 
+Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između vanzemaljske vrste i čovječanstva. Dizajn lika Corti upućuje na njegovu dobrotu, intelektualnost kao i želju za pomoći ljudskoj vrsti u njenom napretku, s obzirom na Vraxile- dizajn samog lika je također i blag što upućuje na njegovu krhkost. Drugi glavni lik u ovoj igri jeste predstavnik predatora pod nazivom Vraxili. Dizajn ovog lika je agresivan i borben te sam li odiše neprijateljskom atmosferom koji je spreman nanijeti štetu ljudskoj vrsti. Pored glavnih likova, za potrebe boljeg igračkog iskustva, stvoreni su dodatno još četiri sporedna lika koji su svi izrađeni istim stilom kao i glavni likovi, te su prilagođeni svojim ulogama. Svi likovi su izrađeni koristeći program Adobe Illustrator, dok je za potrebe animacije korišten web alat Vidnoz.ai.
 - Dizajni okružja: Konceptualna umjetnost i opisi okružja igre.
 
 ## 7. Zvuk i glazba
