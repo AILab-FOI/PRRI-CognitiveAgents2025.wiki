@@ -43,6 +43,7 @@ Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti
 
 - Vizualni stil: Opis vizualnog stila igre i umjetnička inspiracija.
 - Dizajn likova: Konceptualna umjetnost i opisi glavnih likova.
+Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između vanzemaljske vrste i čovječanstva. Dizajn lika Corti upućuje na njegovu dobrotu, intelektualnost kao i želju za pomoći ljudskoj vrsti u njenom napretku, s obzirom na Vraxile- dizajn samog lika je također i blag što upućuje na njegovu krhkost. Drugi glavni lik u ovoj igri jeste predstavnik predatora pod nazivom Vraxili. Dizajn ovog lika je agresivan i borben te sam li odiše neprijateljskom atmosferom koji je spreman nanijeti štetu ljudskoj vrsti. 
 - Dizajni okružja: Konceptualna umjetnost i opisi okružja igre.
 
 ## 7. Zvuk i glazba
