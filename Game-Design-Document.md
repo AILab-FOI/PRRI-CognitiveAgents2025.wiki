@@ -50,9 +50,12 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 
 - **Zvučni efekti**: zvuk nakon pritiska gumba, zvuk tipkanja prilikom ispisivanja teksta, glas koji pripovijeda za vrijeme uvodne scene
 
-- **Glazba**: Izrađena primarno na klaviru uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
+- **Glazba**: Izrađena u programu Musescore pomoću klavira uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
 * Glavna Tema - svira na početnom ekranu, dramatičnog je stila uz postepeno pojačavanje i smanjivanje glasnoće, atmosfera koja simulira dubinu svemira, ali i napetost
 * Tema Nove Europe - svira za vrijeme 1.scene u Novoj Europi, ozbiljnijeg tona, ali tiša i mirnija, jednostavna melodija koja stvara atmosferu, ali ne prevladava nad razgovorom likova
+* Tema Borbe - svira za vrijeme scene borbe sa neprijateljima, napeta, nagle promjene dinamike i ritma kako bi se pojačala dramatičnost
+* Tema Pobjede - svira na posljednjoj sceni, ako je igrač dobio dobar završetak, kratka melodija vedrijeg tona koja daje osjećaj konačnosti
+* Tema Poraza - svira na posljednjoj sceni, ako je igrač dobio loš završetak, kratka melodija čiji je cilj ostaviti igrača neizvjesnim, naglašeni ritam i uznemirujuća melodija
 
 ## 8. Tehnički opis
 
