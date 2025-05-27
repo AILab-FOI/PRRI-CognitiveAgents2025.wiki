@@ -64,13 +64,28 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 
 ## 8. Tehnički opis
 
-- Stroj igre: Stroj igre korišten za razvoj.
-- Platforme: Platforme na kojima će igra biti objavljena.
-- Sustavski zahtjevi (ako je primjenjivo): strojna oprema, programska oprema, mrežna oprema itd.
+- Stroj igre: Harlowe engine unutar Twine okruženja. Korišteni su i HTML, CSS i JavaScript za dodatne UI efekte i mehanike. Za naprednu glasovnu interakciju korišten je Python Chatterbot te Speech Recognition API za obradu glasovnih unosa.
+- Platforme: Igra je dostupna kao web aplikacija (HTML5), i može se igrati direktno u pregledniku. 
 
 ## 9. Plan razvoja
 
-- Ključne točke: Ključne točke razvoja i njihovi očekivani datumi dovršetka.
+- Ključne točke: 
+### Faza istraživanja i planiranja
+Skiciranje korisničkog sučelja, izrada koncepata likova, definiranje priče, crtanje pozadina i postavljanje pozadinskog (backend) sustava.  
+**Planirani datum završetka:** 31.03.2024.
+
+### Faza dizajna
+Treniranje AI komponenti, dovršetak korisničkog sučelja, finalizacija priče te izrada video i audio sadržaja.  
+**Planirani datum završetka:** 04.05.2024.
+
+### Faza razvoja i testiranja
+Testiranje kompatibilnosti svih elemenata igre i njihovo povezivanje u funkcionalnu cjelinu.  
+**Planirani datum završetka:** 17.06.2024.
+
+### Faza finalizacije
+Završno testiranje, poliranje igre i provjera funkcionalnosti. Priprema i dovršavanje dokumentacije.  
+**Planirani datum završetka:** 27.06.2024.
+
 - Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 - Analiza rizika: Potencijalni rizici i strategije ublažavanja.
 
