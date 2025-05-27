@@ -52,10 +52,15 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 
 - **Glazba**: Izrađena u programu Musescore pomoću klavira uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
 * Glavna Tema - svira na početnom ekranu, dramatičnog je stila uz postepeno pojačavanje i smanjivanje glasnoće, atmosfera koja simulira dubinu svemira, ali i napetost
-* Tema Nove Europe - svira za vrijeme 1.scene u Novoj Europi, ozbiljnijeg tona, ali tiša i mirnija, jednostavna melodija koja stvara atmosferu, ali ne prevladava nad razgovorom likova
-* Tema Borbe - svira za vrijeme scene borbe sa neprijateljima, napeta, nagle promjene dinamike i ritma kako bi se pojačala dramatičnost
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Main_Theme%20-%20note.PNG)
+* Tema Nove Europe - svira za vrijeme scene u Novoj Europi, ozbiljnijeg tona, ali tiša i mirnija, jednostavna melodija koja stvara pomalo napetu atmosferu
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/New_Europe_Theme%20-%20note.PNG)
+* Tema Borbe - svira za vrijeme scene borbe sa neprijateljima, napeta, ubrzani tempo, nagle promjene dinamike i ritma kako bi se pojačala dramatičnost
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Battle_Theme%20-%20note.PNG)
 * Tema Pobjede - svira na posljednjoj sceni, ako je igrač dobio dobar završetak, kratka melodija vedrijeg tona koja daje osjećaj konačnosti
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Good_Ending%20-%20note.PNG)
 * Tema Poraza - svira na posljednjoj sceni, ako je igrač dobio loš završetak, kratka melodija čiji je cilj ostaviti igrača neizvjesnim, naglašeni ritam i uznemirujuća melodija
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Bad_Ending%20-%20note.PNG)
 
 ## 8. Tehnički opis
 
