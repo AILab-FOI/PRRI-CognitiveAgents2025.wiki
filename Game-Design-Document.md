@@ -57,7 +57,7 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 ![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/New_Europe_Theme%20-%20note.PNG)
 * Tema Borbe - svira za vrijeme scene borbe sa neprijateljima, napeta, ubrzani tempo, nagle promjene dinamike i ritma
 ![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Battle_Theme%20-%20note.PNG)
-* Tema Pobjede - svira na posljednjoj sceni, ako je igrač dobio dobar završetak, kratka melodija vedrijeg tona koja daje osjećaj konačnosti
+* Tema Pobjede - svira na posljednjoj sceni, ako je igrač dobio dobar završetak, kratka melodija vedrijeg tona uz miran kraj
 ![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Good_Ending%20-%20note.PNG)
 * Tema Poraza - svira na posljednjoj sceni, ako je igrač dobio loš završetak, kratka melodija čiji je cilj ostaviti igrača neizvjesnim, naglašeni ritam i uznemirujuća melodija
 ![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/4dca8070cd3e3751ebd6488116609a1e838f4e22/src/static/media/Bad_Ending%20-%20note.PNG)
