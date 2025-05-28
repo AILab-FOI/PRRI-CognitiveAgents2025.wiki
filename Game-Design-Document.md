@@ -129,12 +129,55 @@ Testiranje kompatibilnosti svih elemenata igre i njihovo povezivanje u funkciona
 Završno testiranje, poliranje igre i provjera funkcionalnosti. Priprema i dovršavanje dokumentacije.  
 **Planirani datum završetka:** 27.06.2024.
 
-- Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
-- Analiza rizika: Potencijalni rizici i strategije ublažavanja.
+- Pregled proračuna: Budgeta nema jer su korišteni besplatni i lagano dostupni alati.  
+- Analiza rizika:
+
+| Rizik                                 | Vjerojatnost | Utjecaj | Mjere ublažavanja                                                                  |
+| ------------------------------------- | ------------ | ------- | ---------------------------------------------------------------------------------- |
+| Kašnjenje u razvoju                   | Srednja      | Visok   | Redoviti sastanci, praćenje gantograma                                             |
+| Tehnički problemi                     | Niska        | Srednji | Detaljnije proučavanje materijala, upit profesora                                  |
+| Vanjski uvjeti(ostali predmeti)       | Visoka       | Visok   | Bolja organizacija i planiranje unaprijed                                          |
+| Premalo sadržaja                      | Srednja      | Srednji | Timski rad i suradnja                                                              |
+| Nedostatak motivacije                 | Srednja      | Visok   | Postavljanje kratkoročnih ciljeva, slavljenje malih pobjeda, preraspodjela poslova |
+| Scope creep (prevelik opseg projekta) | Visoka       | Visok   | Jasno definiranje osnovnih značajki, prioritizacija zadataka                       |
+| Neiskustvo u razvoju igara            | Srednja      | Srednji | Korištenje provjerenih alata i resursa, konzultacija s iskusnijim developerima     |
+| Loše upravljanje verzijama koda       | Srednja      | Visok   | Redovita upotreba GitHub repozitorija, jasno definirane grane i commit poruke      |
 
 ## 11. Dodaci
 
 - Reference: Stellaris, Fallout, Mass Effect, The Deathworlders
-- Izvori i licence: Bilo koji korišteni izvori (grafika, zvuk, video i sl.) i licence pod kojima su korišteni (npr. GPL, Creative Commons i sl.).
-- Rječnik: Definicije pojmova korištenih u dokumentu.
-- Dnevnik promjena: Povijest promjena dokumenta.
+- Izvori i licence: Za izradu određenih vizualnih i zvučnih efekata korišteni su AI alati koji nisu pod licencom.
+
+- Rječnik:
+* Twine - programski alat za razvoj vizualnih novela
+* Kognitivni agenti - modeli trenirani sa određenim setom pitanja koje im igrač može postaviti te određen set odgovora koje mogu dati
+* Corti - dobročudni vanzemaljci s kojima se igrač može udružiti u priči
+* Vraxili - neprijateljski nastrojeni vanzemaljci protiv kojih se igrač bori
+
+- Dnevnik promjena:
+
+| Datum         | Ime člana   |
+|---------------|-------------|
+| 21. ožujka    | icimerman22 |
+| 7. travnja    | skristo22   |
+| 7. travnja    | skristo22   |
+| 8. travnja    | nlastro22   |
+| 9. travnja    | tcosic22    |
+| 9. travnja    | tcosic22    |
+| 9. travnja    | nlastro22   |
+| 9. travnja    | nlastro22   |
+| 9. travnja    | nlastro22   |
+| 9. travnja    | nlastro22   |
+| 7. svibnja    | bsaric22    |
+| 7. svibnja    | bsaric22    |
+| 27. svibnja   | tcosic22    |
+| 27. svibnja   | tcosic22    |
+| 27. svibnja   | tcosic22    |
+| 27. svibnja   | nlastro22   |
+| 28. svibnja   | isango22    |
+| 28. svibnja   | isango22    |
+| 28. svibnja   | isango22    |
+| 28. svibnja   | tcosic22    |
+| 28. svibnja   | skristo22   |
+| 28. svibnja   | tcosic22    |
+| 28. svibnja   | tcosic22    |
