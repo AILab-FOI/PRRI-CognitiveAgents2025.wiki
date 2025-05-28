@@ -71,6 +71,8 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 
 - Stroj igre: Harlowe engine unutar Twine okruženja. Korišteni su i HTML, CSS i JavaScript za dodatne UI efekte i mehanike. Za naprednu glasovnu interakciju korišten je Python Chatterbot te Speech Recognition API za obradu glasovnih unosa.
 - Platforme: Igra je dostupna kao web aplikacija (HTML5), i može se igrati direktno u pregledniku. 
+- U Twineu, razgovori s agentima organizirani su kroz zasebne *passagee*. Svaki passage sadrži jedan iframe u kojem se prikazuje video odgovor agenta, kao i skup ponuđenih pitanja koje igrač može postaviti. Kada igrač odabere jedno od pitanja, Twine preusmjerava na sljedeći passage, koji sadrži novi iframe s odgovorom na odabrano pitanje i novu listu dostupnih pitanja. Na taj način se kroz povezane passag-e oblikuje tijek razgovora, a grananje dijaloga kontrolira se putem jednostavnih Twine linkova.
+
 
 ## 9. Interakcija s agentima
 
