@@ -111,7 +111,7 @@ Ova mehanika čini igru jedinstvenom po načinu na koji koristi kombinaciju tren
 
 
 ## 10. Plan razvoja
-
+![GANTT](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/a9bdf3e22e65f84522594ed472e4566e9af1f449/src/static/media/Online%20Gantt%2020250321_.png)
 - Ključne točke: 
 ### Faza istraživanja i planiranja
 Skiciranje korisničkog sučelja, izrada koncepata likova, definiranje priče, crtanje pozadina i postavljanje pozadinskog (backend) sustava.  
