@@ -34,7 +34,10 @@ Ova slika prikazuje početni zaslon igre koji je izrađen kao skica u alatu Figm
 ![image](https://github.com/user-attachments/assets/d502640e-6be0-43fa-921c-8cca428d6352)
 Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti nakon što korisnik klikne na gumb "New Game" na početnom zaslonu. Zaslon predstavlja uvod u priču, kroz koji će korisnik biti uveden u svijet igre. Također, predviđeno je da narator vodi radnju, dok će glazba dodatno doprinijeti stvaranju odgovarajuće atmosfere i dočarati scenu. 
 
-- Cijela 
+![image](https://github.com/AILab-FOI/PRRI-CognitiveAgents2025/blob/main/src/static/media/monitor3.png?raw=true)
+Ova slika prikazuje dizajn sučelja unutar kojeg se odvija razgovor s agentima. Video odgovori agenata prikazuju se unutar okvira monitora koristeći iframe tehnologiju, čime se stvara dojam izravne komunikacije s likovima unutar svijeta igre. Vizualno rješenje monitora koristi se kako bi se interakcija uklopila u estetski stil igre i dodatno naglasila atmosferu futurističke tehnologije.
+
+ 
 ## 5. Priča i okružje
 
 - **Narativ**: Godina je 2367. U visoko-tehnološkom megagradu Nova Europa, čovječanstvo prvi put susreće vanzemaljsku vrstu – napredne, ali krhke Cortije. Dok svijet raspravlja mogu li im se vjerovati, pojavljuje se nova prijetnja – ratnički Vraxili koji najavljuju uništenje Zemlje. Igrač mora odlučiti: hoće li čovječanstvo preživjeti samo, uz pomoć Cortija – ili neće preživjeti uopće?
