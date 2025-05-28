@@ -23,9 +23,13 @@ Ovaj dokument pruža sveobuhvatan pregled igre Edge of Extinction. Sadržaj uklj
 
 ## 4. Igranje
 
-- Osnovne mehanike igre: Opis ključnih mehanizama koji definiraju igranje.
-- Progresija igre: Kako se napreduje kroz igru (nivoi, priča, itd.).
-- Sučelje i korisničko iskustvo (UI/UX): Pregled sučelja i shema upravljanja.
+- **Osnovne mehanike igre**: <br>
+Glasovna interakcija- Igrač izgovara odluke, a likovi reagiraju u stvarnom vremenu <br>
+AI Likovi - Kognitivni agenti simuliraju prirodan dijalog i odgovaraju prema ponašanju igrača <br>
+Grananje priče- Višestruki završetci koji ovise o povjerenju i savezništvima koje igrač izgradi <br>
+- **Progresija igre:** <br>
+Odvija se kroz narativne odluke koje igrač donosi tijekom razgovora s likovima. Igra nema klasične razine, već se napredak mjeri kroz grananje priče i promjene odnosa s likovima. Svaka odluka vodi igru u drugačijem smjeru i približava jednom od više mogućih završetaka. <br>
+-  **Sučelje i korisničko iskustvo (UI/UX)**: Pregled sučelja i shema upravljanja.
 ![image](https://github.com/user-attachments/assets/5eb831be-af4c-4e76-961a-1a7b7f3b5bcc)
 Ova slika prikazuje početni zaslon igre koji je izrađen kao skica u alatu Figma. Služi kao vizualni prijedlog prije implementacije stvarnog izbornika u Twine. Dizajn daje opći dojam atmosfere igre i način na koji će korisnik započinjati igru kroz glavnu početnu scenu.
 
