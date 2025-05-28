@@ -53,7 +53,7 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 
 ## 7. Zvuk i glazba
 
-- **Zvučni efekti**: zvuk nakon pritiska gumba, zvuk tipkanja prilikom ispisivanja teksta, glas koji pripovijeda za vrijeme uvodne scene
+- **Zvučni efekti**: zvuk nakon pritiska gumba, zvuk šuma prije razgovora s agentom, glas koji pripovijeda za vrijeme uvodne scene, pozadinski ambijent
 
 - **Glazba**: Izrađena u programu Musescore pomoću klavira uz dodatne digitalne obrade zvuka, glasnoće, brzine i sl.
 * Glavna Tema - svira na početnom ekranu, dramatičnog je stila uz postepeno pojačavanje i smanjivanje glasnoće, atmosfera koja simulira dubinu svemira, ali i napetost
@@ -128,7 +128,7 @@ Završno testiranje, poliranje igre i provjera funkcionalnosti. Priprema i dovr�
 
 ## 11. Dodaci
 
-- Reference: Bilo koje reference ili inspiracije za igru.
+- Reference: Stellaris, Fallout, Mass Effect, The Deathworlders
 - Izvori i licence: Bilo koji korišteni izvori (grafika, zvuk, video i sl.) i licence pod kojima su korišteni (npr. GPL, Creative Commons i sl.).
 - Rječnik: Definicije pojmova korištenih u dokumentu.
 - Dnevnik promjena: Povijest promjena dokumenta.
