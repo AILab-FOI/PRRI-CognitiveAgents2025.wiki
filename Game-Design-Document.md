@@ -33,6 +33,8 @@ Ova slika prikazuje početni zaslon igre koji je izrađen kao skica u alatu Figm
 
 ![image](https://github.com/user-attachments/assets/d502640e-6be0-43fa-921c-8cca428d6352)
 Ova slika, izrađena u alatu Figma, prikazuje skicu zaslona koji će se pojaviti nakon što korisnik klikne na gumb "New Game" na početnom zaslonu. Zaslon predstavlja uvod u priču, kroz koji će korisnik biti uveden u svijet igre. Također, predviđeno je da narator vodi radnju, dok će glazba dodatno doprinijeti stvaranju odgovarajuće atmosfere i dočarati scenu. 
+
+- Cijela 
 ## 5. Priča i okružje
 
 - **Narativ**: Godina je 2367. U visoko-tehnološkom megagradu Nova Europa, čovječanstvo prvi put susreće vanzemaljsku vrstu – napredne, ali krhke Cortije. Dok svijet raspravlja mogu li im se vjerovati, pojavljuje se nova prijetnja – ratnički Vraxili koji najavljuju uništenje Zemlje. Igrač mora odlučiti: hoće li čovječanstvo preživjeti samo, uz pomoć Cortija – ili neće preživjeti uopće?
@@ -67,7 +69,37 @@ Glavni likovi su Corti i Vraxili koji ostvaruju cjelokupnu komunikaciju između 
 - Stroj igre: Harlowe engine unutar Twine okruženja. Korišteni su i HTML, CSS i JavaScript za dodatne UI efekte i mehanike. Za naprednu glasovnu interakciju korišten je Python Chatterbot te Speech Recognition API za obradu glasovnih unosa.
 - Platforme: Igra je dostupna kao web aplikacija (HTML5), i može se igrati direktno u pregledniku. 
 
-## 9. Plan razvoja
+## 9. Interakcija s agentima
+
+Jedna od ključnih mehanika igre **Edge of Extinction** je vođena interakcija s kognitivnim agentima. Kroz ove razgovore igrač napreduje u priči, donosi odluke i otključava nove sadržaje. 
+
+### Tehnička izvedba
+
+- Agenti su prikazani kao animirani likovi čiji se odgovori reproduciraju kroz **video isječke unutar iframe kontejnera**. 
+- Svaki agent treniran je za cjeloviti dijalog unutar svog narativnog segmenta.
+- Za svakog agenta snimljene su unaprijed pripremljene video sekvence koje odgovaraju pojedinim odgovorima u razgovoru. 
+- Ovisno o korisnikovom unosu, prikazuje se odgovarajući dio videa – čime se stvara iluzija stvarnog dijaloga.
+
+### Fleksibilnost unosa
+
+- Agenti su osposobljeni da prepoznaju **više načina postavljanja istog pitanja**, npr. ako igrač krivo izgovori neke riječi ili izostavi dio rečenice, sustav će prepoznati značenje i prikazati odgovarajući odgovor.
+- Ova fleksibilnost omogućava prirodniji osjećaj razgovora i povećava uranjanje igrača u priču.
+
+### Uloga u igranju
+
+- Dijalozi s agentima su **glavna mehanika za napredovanje u radnji**.
+- Ovisno o izborima igrača u razgovoru, aktiviraju se različiti video odgovori, što rezultira grananjem priče.
+- Odgovori koje igrač daje mogu utjecati na odnose s likovima, pristup određenim frakcijama i konačne ishode igre.
+
+### Primjena
+
+- Svaki put kad igrač postavi pitanje ili odabere odgovor, sustav koristi **semantičku analizu** za prepoznavanje najbližeg preddefiniranog odgovora.
+- Pomoću JavaScript logike i povezane baze odgovora, aktivira se pripadajući video koji se prikazuje unutar iframe-a, čime se simulira realna konverzacija.
+
+Ova mehanika čini igru jedinstvenom po načinu na koji koristi kombinaciju treniranih agenata i video prikaza za pružanje duboke, interaktivne naracije.
+
+
+## 10. Plan razvoja
 
 - Ključne točke: 
 ### Faza istraživanja i planiranja
@@ -89,7 +121,7 @@ Završno testiranje, poliranje igre i provjera funkcionalnosti. Priprema i dovr�
 - Pregled proračuna: Gruba procjena budžeta, uključujući softver, hardver i troškove rada.
 - Analiza rizika: Potencijalni rizici i strategije ublažavanja.
 
-## 10. Dodaci
+## 11. Dodaci
 
 - Reference: Bilo koje reference ili inspiracije za igru.
 - Izvori i licence: Bilo koji korišteni izvori (grafika, zvuk, video i sl.) i licence pod kojima su korišteni (npr. GPL, Creative Commons i sl.).
