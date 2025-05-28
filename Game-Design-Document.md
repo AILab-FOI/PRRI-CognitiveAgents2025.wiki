@@ -42,12 +42,13 @@ Ova slika prikazuje dizajn sučelja unutar kojeg se odvija razgovor s agentima. 
 - **Narativ**: Godina je 2367. U visoko-tehnološkom megagradu Nova Europa, čovječanstvo prvi put susreće vanzemaljsku vrstu – napredne, ali krhke Cortije. Dok svijet raspravlja mogu li im se vjerovati, pojavljuje se nova prijetnja – ratnički Vraxili koji najavljuju uništenje Zemlje. Igrač mora odlučiti: hoće li čovječanstvo preživjeti samo, uz pomoć Cortija – ili neće preživjeti uopće?
 - **Postavke svijeta**: Svijet igre smješten je u 2367. godinu, na Zemlju koja je tehnološki napredna, ali društveno podijeljena. Nacionalne granice su nestale, zamijenjene Globalnom Federacijom kojom upravlja tehnokratska elita. Radnja igre se odvija u megagradu Nova Europa – futuristički grad s letećim vozilima i vrlo naprednom tehnologijom u centru pažnje te periferijom koja tone u siromaštvo i industrijski kaos.
 - **Likovi**: 
-* Igrač (protagonist) – Donosi ključne odluke koje određuju tijek priče i sudbinu čovječanstva.
-* Nylar (Corti predstavnik) – Intelektualan i smiren, želi pomoći ljudima, ali skriva dio istine o svojoj vrsti.
-* K’raath (Vođa Vraxila) – Brutalan, direktan i ratoboran. Vjeruje da je dominacija jedini oblik komunikacije.
-* Predsjednica Hale – Politička vođa Globalne Federacije. Vješto balansira između straha i diplomacije.
-* Dr. Johnson – Znanstvenik koji simpatizira Cortije, ali sumnja u njihove prave motive.
-* General Smith – Predstavlja vojni pogled na situaciju. Skeptičan prema savezima, uvijek spreman za sukob.
+1. Igrač (protagonist) – Donosi ključne odluke koje određuju tijek priče i sudbinu čovječanstva.
+2. Nylar (Corti predstavnik) – Intelektualan i smiren, želi pomoći ljudima, ali skriva dio istine o svojoj vrsti.
+3. K’raath (Vođa Vraxila) – Brutalan, direktan i ratoboran. Vjeruje da je dominacija jedini oblik komunikacije.
+4. Predsjednica Hale – Politička vođa Globalne Federacije. Vješto balansira između straha i diplomacije.
+5. Dr. Johnson – Znanstvenik koji simpatizira Cortije, ali sumnja u njihove prave motive.
+6. General Smith – Predstavlja vojni pogled na situaciju. Skeptičan prema savezima, uvijek spreman za sukob.
+
 
 ## 6. Vizuali
 
